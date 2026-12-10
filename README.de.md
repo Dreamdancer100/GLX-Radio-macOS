@@ -104,6 +104,70 @@ Du kannst GLX Radio 14 Tage lang mit allen Funktionen kostenlos testen. Danach b
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+### 📻 Sender
+
+- **Senderdatenbank mit über 40.000 Sendern** (radio-browser.info): Suche nach Sendername oder Genre
+- **Externe Radiosender:** die beliebtesten deutschen Sender live, nach Beliebtheit sortiert, mit "Mehr laden"
+- **10 Sender schon beim ersten Start** als Favoriten angelegt: 1LIVE, NDR 2, Radio Hamburg, N-JOY, SWR3, Bayern 3, Antenne Bayern, Deutschlandfunk, radio ffn, bigFM
+- **Eigene Sender** mit Stream-Link und Logo. Der Link darf auch eine Wiedergabeliste sein: .m3u, .m3u8, .pls, .asx, .xspf
+- **Playlisten laden:** m3u-, m3u8- oder pls-Datei über das Menü, über "Importieren" oder einfach ins Fenster ziehen. Alle Sender landen in einem Ordner mit dem Namen der Datei, doppelte kommen nicht doppelt
+- **Sender-Logos** für jeden Sender, auch für eigene Sender und Sender aus Playlisten: GLX Radio sucht das Logo selbst (Senderdatenbank und Webseite des Senders), oder du nimmst ein Bild aus deinem Logo-Ordner oder vom Mac
+
+### ⭐ Favoriten und Ordner
+
+- Favoriten mit eigener Reihenfolge
+- **Sender-Ordner** anlegen, umbenennen und löschen
+- **Meist gespielt** mit Zähler
+- Favoriten mit Ordnern als Datei sichern und wieder laden, auch die Sicherungsdatei aus der Nextcloud-App GLX Radio
+
+### ▶️ Player
+
+- Senderlogo, laufender Titel, Zurück, Abspielen/Pause, Weiter durch die Favoriten, Ton aus, Lautstärke
+- **Mini-Equalizer** unter den Knöpfen: Balken zeigen die echten Pegel, links Bässe, in der Mitte Mitten, rechts Höhen
+- Ladering ums Logo, solange ein Sender lädt oder nachlädt
+- **Sender-Infos:** Genre, Bitrate, Codec, Land, Sprache, Verbindung
+- Hängt sich nach Abbrüchen von selbst wieder an ("Kurz unterbrochen, spielt gleich weiter")
+- **Mediatasten** der Tastatur und die Wiedergabeanzeige von macOS zeigen Sender und Titel
+
+### 🪟 Drei Player-Größen
+
+| Größe | So sieht er aus |
+|---|---|
+| Großes Fenster | Player oben, Senderliste darunter scrollt, Knopf "50%" für halbe Bildschirmgröße |
+| Mini-Player | kleines Fenster über allen anderen, überall anfassbar, mit aufklappbarer Senderliste |
+| Leisten-Player | schmale Leiste oben direkt unter der Menüleiste, per Knopf "Leiste" oder durch Ziehen an den oberen Rand |
+
+Mini- und Leisten-Player zeigen Bitrate, Codec, Land und Genre.
+
+### 🎚️ Equalizer
+
+- **10 Bänder** von 31 Hz bis 16 kHz (31, 62, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz) und Vorverstärkung
+- **11 Vorgaben:** Flach, Rock, Pop, Jazz, Klassik, Dance, Bass-Anhebung, Höhen-Anhebung, Sprache, Loudness, Nachtmodus
+- Eigene Vorgaben speichern
+
+### 🔊 Ausgabegerät
+
+- Lautsprecher, Kopfhörer, Bluetooth, HDMI oder USB wählen, in den Einstellungen und im Mini- und Leisten-Player über das Lautsprecher-Symbol
+
+### ⚙️ Einstellungen
+
+- **12 Designs** mit Rahmen in der Knopffarbe: GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Hoher Kontrast
+- **Sprachen:** Deutsch und Englisch
+- Sender-Logos anzeigen, Logo-Ordner wählen, Mini-Player immer im Vordergrund
+- **Einführungs-Rundgang** in wenigen Schritten, jederzeit wieder startbar
+- Hilfe im Programm, Updates von glx-tools.de
+
+### 🔗 Passt zusammen mit
+
+- **GLX Radio Windows**: entsteht aus denselben Quellen wie die Mac-Fassung
+- **GLX Radio für Nextcloud**: alles, was die Nextcloud-App kann, ist auch hier drin, ihre Sicherungsdatei lässt sich laden
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - macOS (Intel oder Apple Silicon)

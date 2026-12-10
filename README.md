@@ -104,6 +104,70 @@ You can test GLX Radio for 14 days with all features free of charge. After that 
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+### 📻 Stations
+
+- **Station database with more than 40,000 stations** (radio-browser.info): search by station name or genre
+- **External radio stations:** the most popular German stations live, sorted by popularity, with "Load more"
+- **10 stations ready on first start** as favourites: 1LIVE, NDR 2, Radio Hamburg, N-JOY, SWR3, Bayern 3, Antenne Bayern, Deutschlandfunk, radio ffn, bigFM
+- **Your own stations** with stream link and logo. The link may also be a playlist: .m3u, .m3u8, .pls, .asx, .xspf
+- **Load playlists:** an m3u, m3u8 or pls file via the menu, via "Import" or simply dragged into the window. All stations go into a folder named after the file, duplicates are skipped
+- **Station logos** for every station, also for your own stations and stations from playlists: GLX Radio finds the logo itself (station database and the station's website), or you pick a picture from your logo folder or from the Mac
+
+### ⭐ Favourites and folders
+
+- Favourites in your own order
+- Create, rename and delete **station folders**
+- **Most played** with counter
+- Back up favourites with folders to a file and load them again, including the backup file from the GLX Radio Nextcloud app
+
+### ▶️ Player
+
+- Station logo, current title, previous, play/pause, next through the favourites, mute, volume
+- **Mini equalizer** below the buttons: bars show the real levels, bass on the left, mids in the middle, treble on the right
+- Loading ring around the logo while a station loads or reconnects
+- **Station info:** genre, bitrate, codec, country, language, connection
+- Reconnects by itself after dropouts ("Briefly interrupted, will continue shortly")
+- Keyboard **media keys** and the macOS Now Playing display show station and title
+
+### 🪟 Three player sizes
+
+| Size | What it looks like |
+|---|---|
+| Large window | Player at the top, station list scrolls below, "50%" button for half the screen size |
+| Mini player | small window above all others, can be grabbed anywhere, with a fold-out station list |
+| Bar player | slim bar at the top, right under the menu bar, via the "Bar" button or by dragging to the top edge |
+
+Mini and bar player show bitrate, codec, country and genre.
+
+### 🎚️ Equalizer
+
+- **10 bands** from 31 Hz to 16 kHz (31, 62, 125, 250, 500 Hz, 1, 2, 4, 8, 16 kHz) and preamp
+- **11 presets:** Flat, Rock, Pop, Jazz, Classical, Dance, Bass boost, Treble boost, Speech, Loudness, Night mode
+- Save your own presets
+
+### 🔊 Output device
+
+- Choose speakers, headphones, Bluetooth, HDMI or USB, in the settings and in the mini and bar player via the speaker icon
+
+### ⚙️ Settings
+
+- **12 designs** with a frame in the button colour: GLX Neon, Dark, Light, Black, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silver shell, High contrast
+- **Languages:** German and English
+- Show station logos, choose logo folder, mini player always on top
+- **Intro tour** in a few steps, can be restarted at any time
+- Help in the app, updates from glx-tools.de
+
+### 🔗 Works together with
+
+- **GLX Radio Windows**: built from the same sources as the Mac version
+- **GLX Radio for Nextcloud**: everything the Nextcloud app can do is in here too, and its backup file can be loaded
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - macOS (Intel or Apple silicon)
