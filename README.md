@@ -123,6 +123,26 @@ For support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 The GLX program family
+
+GLX Radio macOS belongs to these GLX program groups:
+
+**GLX Radio** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-radio&type=repositories)
+- [GLX Radio Windows](https://github.com/Dreamdancer100/GLX-Radio-Windows) – internet radio player for Windows
+- [GLX Radio Nextcloud](https://github.com/Dreamdancer100/Nextcloud-GLX-Radio) – internet radio inside your Nextcloud
+
+**macOS** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-macos&type=repositories)
+- [GLX macOS Remote Basis](https://github.com/Dreamdancer100/GLX-Remote-macOS) – remote support from your Mac
+- [GLX Remote macOS Client](https://github.com/Dreamdancer100/GLX-Remote-macOS-Client) – free Mac app to receive remote help
+- [GLX Note macOS](https://github.com/Dreamdancer100/GLX-Note-macOS) – fast text editor for macOS with syntax highlighting
+- [GLX SFTP macOS](https://github.com/Dreamdancer100/GLX-SFTP-macOS) – SFTP, SSH, FTP and FTPS client for macOS
+
+🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 License
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. All rights reserved.  
